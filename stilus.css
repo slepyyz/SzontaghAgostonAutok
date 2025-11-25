@@ -1,0 +1,88 @@
+main{
+    display: grid;
+    grid-template-areas: 
+    'h h'
+    'n n'
+    'a fi'
+    'fo fo';
+}
+
+header{
+    grid-area: h;
+    color: #18825E;
+}
+
+nav{
+    grid-area: n;
+    background-color: #18825E;
+    padding: 20px;
+}
+
+nav a{
+    color: #70D2AB;
+    text-decoration: none;
+    margin: 10px;
+}
+
+#nagy{
+    grid-area: a;
+    display: grid;
+    grid-template-areas: 'b j';
+}
+
+#bal{
+    grid-area: b;
+    border: 1px #DFDFDD solid;
+    border-radius: 5px;
+    text-align: center;
+    margin: 10px;
+}
+
+#bal img{
+    width: 300px;
+    border: 1px #DFDFDD solid;
+    padding: 5px;
+    margin-top: 10px;
+}
+
+#jobb{
+    grid-area: j;
+    border: 1px #DFDFDD solid;
+    border-radius: 5px;
+    text-align: center;
+    margin: 10px;
+}
+
+#jobb img{
+    width: 300px;
+    border: 1px #DFDFDD solid;
+    padding: 5px;
+    margin-top: 10px;
+}
+
+h2{
+    border-bottom: 1px #DFDFDD solid;
+    background-color: #F7F7F4;
+    margin: 0;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: #008768;
+}
+
+figure{
+    grid-area: fi;
+}
+
+figure img{
+    width: 300px;
+}
+
+footer{
+    grid-area: fo;
+}
+
+p{
+    text-align: justify;
+    margin-left: 50px;
+    margin-right: 50px;
+}
